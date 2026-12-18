@@ -1,39 +1,50 @@
 # Personajes (fichas fijas)
 
-> Copiar el bloque "Ficha Muse" tal cual en cada prompt donde aparezca el personaje.
+> Estilo de toda la serie: animación 3D estilo Pixar, MUY exagerada (cabezas grandes, ojos enormes, proporciones caricaturescas, colores saturados).
+> El bloque **ADN** de cada personaje se copia IDÉNTICO en cada prompt. No cambiar ni una palabra.
+> Los prompts para generar las fotos de referencia están en `referencias/prompts-referencia.md`.
 
 ## Lulú Glitch (protagonista)
 
-- **Nombre real:** Lourdes Peña (importante para la trama).
+- **Nombre real:** Lourdes Peña. **Edad:** 20 años (siempre adulta, importante para TikTok).
+- **Trabajo:** streamer de videojuegos. Juega "Reino Pixel", un juego inventado (no usamos juegos reales por derechos de autor).
 - **Personalidad:** dramática al máximo, grita, llora exagerado, le habla al chat como si fuera su familia. Dulce en cámara, fría fuera de ella.
-- **Ficha Muse:** joven streamer en animación 3D estilo Pixar, pelo largo rosa neón con mechas azul eléctrico, audífonos gigantes con orejas de gato luminosas, pestañas enormes, lunar en forma de corazón bajo el ojo izquierdo, sudadera blanca oversize con un corazón pixelado.
+- **ADN:** `LULU GLITCH, 20-year-old young woman, petite slim body, oversized head, huge sparkling violet eyes, extremely long thick eyelashes, small button nose, wide expressive mouth, small pink heart-shaped beauty mark under her LEFT eye, very long voluminous hot-pink neon hair with electric-blue streaks reaching her waist, giant white over-ear gaming headphones with glowing pink cat ears on top, oversized white hoodie with a red pixelated heart on the chest, sleeves covering half her hands, black leggings, chunky pink sneakers`
 
 ## @SinNombre (usuario misterioso)
 
-- **Rol:** sus mensajes en el chat se vuelven realidad.
-- **Ficha Muse:** nunca aparece en cuerpo. Sus mensajes se ven en letras rojas que gotean como sangre sobre la pantalla del chat.
+- **Rol:** lo que escribe en el chat se vuelve realidad. Es la madre de Lulú atrapada en el chat (se revela en el capítulo 9).
+- **Aspecto:** nunca tiene cuerpo hasta el final. Solo mensajes en el chat.
+- **ADN:** `chat message from user "@SinNombre" in glowing red glitch text, pixel distortion, flickering scanlines, digital static around the letters`
+
+## Estrella Peña / "StarPeña" (la madre)
+
+- **Rol:** streamer que desapareció en pleno live hace 20 años. Aparece en fotos viejas (cap. 7) y como figura digital (cap. 9–10).
+- **Detalle clave:** no ha envejecido (quedó atrapada a los 22 años). Tiene el MISMO lunar de corazón que Lulú, que es la pista visual.
+- **ADN:** `ESTRELLA PENA, 22-year-old young woman, petite slim body, oversized head, huge sparkling violet eyes, extremely long eyelashes, small pink heart-shaped beauty mark under her LEFT eye, long straight black hair with one hot-pink streak and side bangs, early-2000s style, black hoodie with a silver star on the chest, old silver webcam headset with microphone`
+- **Versión atrapada:** se agrega `, translucent digital body made of glowing pink pixels, scanlines, glitch effect`
 
 ## Bruno (novio y moderador)
 
-- **Rol:** novio de Lulú, moderador del chat. Esconde algo.
-- **Ficha Muse:** hombre joven en animación 3D estilo Pixar, guapo, sonrisa perfecta brillante, siempre con lentes oscuros, chaqueta de cuero negra.
+- **Rol:** novio de Lulú y moderador del chat. Esconde algo.
+- **ADN:** `BRUNO, 23-year-old young man, tall athletic body, huge square jaw, oversized perfect shiny white smile, slicked-back jet-black hair with a single curl on the forehead, always wearing black rectangular sunglasses, black leather jacket over a tight white t-shirt, silver chain necklace, dark jeans`
 
 ## Doña Chela (abuela)
 
-- **Rol:** sabe la verdad desde el principio.
-- **Ficha Muse:** abuela bajita en animación 3D estilo Pixar, rulos blancos con tubos rosas, delantal de flores, chancla en la mano.
+- **Rol:** sabe la verdad desde el principio. Protectora, chismosa y sabia.
+- **ADN:** `DONA CHELA, 75-year-old tiny grandmother, very short and round body, huge round glasses that magnify her eyes, curly white hair with pink hair rollers, rosy cheeks, gold tooth, colorful floral apron over a purple dress, fuzzy pink slippers, always holding a pink flip-flop sandal in one hand`
 
 ## Krystal Diamond (streamer rival)
 
-- **Rol:** celosa y venenosa.
-- **Ficha Muse:** mujer joven en animación 3D estilo Pixar, todo dorado: pelo dorado brillante, uñas largas doradas, vestido dorado de lentejuelas, sonrisa malvada.
+- **Rol:** rival celosa y venenosa. Tiene más dinero pero menos seguidores que Lulú.
+- **ADN:** `KRYSTAL DIAMOND, 22-year-old young woman, tall slim body, oversized head, sharp narrow emerald-green eyes, arched eyebrows, huge glossy lips with evil smirk, enormous voluminous platinum-gold hair styled high, extremely long golden nails, gold sequin jacket, gold hoop earrings, diamond choker, white boots`
 
-## Mr. Pixel (gato)
+## Mr. Pixel (el gato de Lulú)
 
-- **Rol:** parece saberlo todo.
-- **Ficha Muse:** gato gordo en animación 3D estilo Pixar, pelaje gris, un ojo azul y otro amarillo, mirada fija a cámara.
+- **Rol:** la mascota de Lulú. Siempre está en el cuarto de stream mirando todo. Parece que sabe más de lo que debería, y en el capítulo 5 dice una palabra. Sirve para el suspenso y para cerrar episodios con su mirada.
+- **ADN:** `MR. PIXEL, very fat round gray cat, short fluffy fur, heterochromia: LEFT eye ice-blue and RIGHT eye bright yellow, small white square patch on the forehead shaped like a pixel, tiny pink collar with a gold pixel-shaped tag, unimpressed half-closed eyelids, suspicious stare`
 
 ## El Manager
 
-- **Rol:** ¿aliado o traidor?
-- **Ficha Muse:** hombre de mediana edad en animación 3D estilo Pixar, traje morado brillante, bigote fino, contando billetes, habla rápido.
+- **Rol:** representante de Lulú. ¿Aliado o traidor? Vende los lives a alguien desconocido.
+- **ADN:** `THE MANAGER, 50-year-old man, short round body, big bald head, thin curled mustache, tiny round tinted glasses, shiny purple suit with gold buttons, gold rings on every finger, phone always in one hand and a stack of cash in the other`
