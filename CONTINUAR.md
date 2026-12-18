@@ -27,8 +27,8 @@ ESTADO ACTUAL
 - Capítulo 1: los 9 clips están generados y se sumaron 3 rellenos (capitulos/capitulo-01-relleno.md). Versión final: 12 clips, 120 s, 720x1280, en este orden: CLIP 1, CLIP 2, RELLENO A, CLIP 3, CLIP 4, RELLENO B, CLIP 5, CLIP 6, RELLENO C, CLIP 7, CLIP 8, CLIP 9. Existen versiones de 90 s, 120 s sin transiciones y 120,7 s con transiciones (reglas-muse.md, sección Transiciones). Los vídeos no están en el repo; el estado está en capitulos/capitulo-01.md.
 - Pendiente: Pedro revisa la versión de 120,7 s con transiciones (intensidad del glitch, cortes A/B/C, diálogos iguales a los subtítulos) y después se publica según capitulos/capitulo-01.md.
 - Pendiente: repetir sinnombre-02-vacio porque salió con el chat en inglés.
-- Siguiente paso: el siguiente capítulo según temporada-1.md, cuando Pedro lo pida.
+- Capítulo 2: guion listo en capitulos/capitulo-02.md (20 clips, 200 s, 6 de relleno, ritmo más rápido). Siguiente paso: generar sus clips en Muse con "Genera el CLIP N del archivo capitulos/capitulo-02.md".
 - Más adelante: Doña Chela, Krystal Diamond, el Manager, Estrella Peña (la madre, que es @SinNombre) y los demás escenarios, cuando aparezcan en la historia.
 
-Empieza confirmando que leíste el repo y resumiendo en pocas líneas dónde estamos. Luego seguimos con lo pendiente del Capítulo 1 o con el siguiente capítulo, según lo que pida Pedro.
+Empieza confirmando que leíste el repo y resumiendo en pocas líneas dónde estamos. Luego seguimos con los clips del Capítulo 2 o con lo pendiente, según lo que pida Pedro.
 ```
