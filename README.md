@@ -33,5 +33,5 @@ Lulú Glitch, streamer de videojuegos de 20 años, descubre que lo que escribe e
 - [x] Título definitivo: NO APAGUES EL LIVE
 - [x] Herramienta para fotos y videos: Muse
 - [x] País de publicación: Brasil
-- [ ] Idioma de los diálogos
+- [x] Idioma: diálogos en español con subtítulos en español
 - [ ] Capítulo 1
