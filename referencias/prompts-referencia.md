@@ -55,7 +55,7 @@ Opcional, si Muse logra varias vistas en una sola imagen. Sube la Hoja 0 y la Ho
 
 ### Hoja 2: expresiones (`lulu-02-expresiones.png`)
 ```
-3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Expression sheet of LULU GLITCH, same character as the reference image, small pink heart-shaped beauty mark under her LEFT eye, hot-pink neon hair with electric-blue streaks, giant white headphones with glowing pink cat ears. Six close-up head shots in a grid: screaming in shock with mouth wide open, crying with huge exaggerated cartoon tears, sweet smile talking to camera, terrified with trembling eyes, furious with clenched teeth, suspicious side-eye. Plain light gray background, no text.
+3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Expression sheet of LULU GLITCH, same character as the reference image, small pink heart-shaped beauty mark under her LEFT eye, long wavy hot-pink neon hair with electric-blue streaks, giant white headphones with white cat ears with glowing pink inner lining, white hoodie with a red pixelated heart. Six close-up head shots in a grid: screaming in shock with mouth wide open, crying with huge exaggerated cartoon tears, sweet smile talking to camera, terrified with trembling eyes, furious with clenched teeth, suspicious side-eye. Plain light gray background, no text.
 ```
 
 ### Hoja 3: en su silla de stream (`lulu-03-pose-stream.png`)
