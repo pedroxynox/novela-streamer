@@ -23,8 +23,9 @@ CÓMO TRABAJAMOS
 ESTADO ACTUAL
 - Listo: Lulú (hoja de 4 vistas y 6 expresiones), Bruno (hoja de 4 vistas y 6 expresiones), Mr. Pixel (hoja y 6 expresiones), cuarto de stream en plano general (esc-cuarto-01).
 - Pendiente: la vista de la webcam del cuarto (esc-cuarto-02) todavía tiene en la repisa de arriba un gato blanco con moño (parece Hello Kitty) y un peluche rosa redondo (parece Kirby). Hay que quitarlos con una edición en Muse. No es urgente, porque la cabeza de Lulú tapa esa esquina.
-- Siguiente paso: la pantalla del chat con el mensaje de @SinNombre (en rojo con efecto glitch, sin sangre). Los prompts están en referencias/prompts-referencia.md. Con eso escribimos el Capítulo 1 clip por clip: imágenes de referencia que subir, prompt de Muse, diálogo, subtítulo y cómo termina cada clip para enlazar con el siguiente. Guárdalo en capitulos/.
+- Listo también: pantalla del chat de @SinNombre (sinnombre-01-chat). La versión sin frase (sinnombre-02-vacio) salió con el chat en inglés y hay que repetirla.
+- Siguiente paso: generar en Muse los 9 clips del Capítulo 1 (capitulos/capitulo-01.md) y revisarlos.
 - Más adelante: Doña Chela, Krystal Diamond, el Manager, Estrella Peña (la madre, que es @SinNombre) y los demás escenarios, cuando aparezcan en la historia.
 
-Empieza confirmando que leíste el repo y resumiendo en pocas líneas dónde estamos. Luego seguimos con la pantalla del chat de @SinNombre.
+Empieza confirmando que leíste el repo y resumiendo en pocas líneas dónde estamos. Luego seguimos con los clips del Capítulo 1.
 ```
