@@ -131,15 +131,35 @@ Sube `bruno-01-cuerpo.webp` como referencia y cambia `EXPRESIÓN` al final:
 
 ## MR. PIXEL
 
-### Hoja 1: cuerpo completo (`pixel-01-cuerpo.png`)
+**Ojo con los lados:** el ojo IZQUIERDO del gato (azul hielo) se ve a la DERECHA de la imagen cuando mira de frente, igual que el lunar de Lulú. Los prompts ya lo dicen para que Muse no los invierta.
+
+**Prompt negativo para el gato:**
 ```
-3D animated character, Pixar-style, stylized cartoon cat proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Character reference sheet of MR. PIXEL, very fat round gray cat, short fluffy fur, heterochromia: LEFT eye ice-blue and RIGHT eye bright yellow, small white square patch on the forehead shaped like a pixel, tiny pink collar with a gold pixel-shaped tag, unimpressed half-closed eyelids. Turnaround: front view, side view, sitting pose, lying down pose, plain light gray background, consistent design in all views, no text.
+photorealistic, realistic cat, live action, anime, 2D, flat illustration, both eyes the same color, swapped eye colors, thin cat, no collar
 ```
 
-### Hoja 2: la mirada (`pixel-02-mirada.png`)
+### Hoja 1: cuerpo completo (`pixel-01-cuerpo.webp`)
 ```
-3D animated character, Pixar-style, stylized cartoon cat proportions, vibrant saturated colors, high detail, 8k render. MR. PIXEL, same character as the reference image, extreme close-up of his face staring directly into the camera, LEFT eye ice-blue and RIGHT eye bright yellow glowing slightly in the dark, pink LED light on one side of his face, mysterious suspicious stare. Vertical 9:16 framing, no text.
+3D animated character, Pixar-style, highly exaggerated cartoon proportions, stylized cartoon cat, family-friendly, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Character reference sheet of MR. PIXEL, very fat round gray cat, short fluffy fur, heterochromia: LEFT eye ice-blue and RIGHT eye bright yellow, small white square patch on the forehead shaped like a pixel, tiny pink collar with a gold pixel-shaped tag, unimpressed half-closed eyelids, suspicious stare. Oversized round head, huge eyes, chubby belly, short stubby legs. The eye colors never swap sides: in the front view the ice-blue eye is on the right side of the image and the yellow eye is on the left side of the image. Turnaround: front view, side profile facing left showing his ice-blue left eye, sitting pose, lying down pose, plain light gray background, consistent design in all views, no text.
 ```
+Si salen los ojos al revés, agrega al final: `Front view check: viewer sees yellow eye on the left, ice-blue eye on the right.`
+
+### Expresiones, una por imagen
+Sube `pixel-01-cuerpo.webp` como referencia y cambia `EXPRESIÓN` al final:
+```
+3D animated character, Pixar-style, highly exaggerated cartoon proportions, stylized cartoon cat, family-friendly, vibrant saturated colors, soft cinematic lighting, high detail. Close-up portrait of MR. PIXEL, same character and same face as the reference image, very fat round gray cat, short fluffy fur, heterochromia: LEFT eye ice-blue and RIGHT eye bright yellow, small white square patch on the forehead shaped like a pixel, tiny pink collar with a gold pixel-shaped tag, unimpressed half-closed eyelids, suspicious stare. The ice-blue eye is on the right side of the image and the yellow eye is on the left side of the image. Plain light gray background, vertical 9:16 framing, no text. Expression: EXPRESIÓN
+```
+
+| Expresión | Texto para el prompt | Archivo |
+|---|---|---|
+| La mirada (cierre de capítulo) | `staring directly into the camera without blinking, both eyes glowing slightly, mysterious and serious` | `pixel-exp-mirada.webp` |
+| Aburrido | `extremely unimpressed, flat half-closed eyelids, mouth in a flat line, totally bored` | `pixel-exp-aburrido.webp` |
+| Sospecha | `suspicious side-eye looking to the left, one eyebrow raised` | `pixel-exp-sospecha.webp` |
+| Susto | `startled, eyes wide open, fur puffed up, ears flat back` | `pixel-exp-susto.webp` |
+| Bufido | `hissing angrily, ears flat, small cartoon fangs, fur puffed up` | `pixel-exp-bufido.webp` |
+| Habla (cap. 5) | `mouth slightly open as if saying one word, eyes wide and very serious` | `pixel-exp-habla.webp` |
+
+> En Susto, Bufido y Habla los ojos se abren más que en el ADN. Es normal: lo que no debe cambiar son los colores de los ojos, la mancha cuadrada y el collar.
 
 ---
 

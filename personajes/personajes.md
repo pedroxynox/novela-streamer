@@ -65,6 +65,18 @@
 ## Mr. Pixel (el gato de Lulú)
 
 - **Rol:** la mascota de Lulú. Siempre está en el cuarto de stream mirando todo. Parece que sabe más de lo que debería, y en el capítulo 5 dice una palabra. Sirve para el suspenso y para cerrar episodios con su mirada.
+- **Lados de los ojos:** el ojo izquierdo (azul hielo) se ve a la derecha de la imagen cuando mira de frente.
+- **Fotos de referencia** (pendientes, en `referencias/imagenes/`): siempre subir `pixel-01-cuerpo.webp` + la expresión del clip.
+
+  | Emoción del clip | Imagen |
+  |---|---|
+  | Mirada a cámara (cierre) | `pixel-exp-mirada.webp` |
+  | Aburrido | `pixel-exp-aburrido.webp` |
+  | Sospecha | `pixel-exp-sospecha.webp` |
+  | Susto | `pixel-exp-susto.webp` |
+  | Bufido | `pixel-exp-bufido.webp` |
+  | Habla (cap. 5) | `pixel-exp-habla.webp` |
+
 - **ADN:** `MR. PIXEL, very fat round gray cat, short fluffy fur, heterochromia: LEFT eye ice-blue and RIGHT eye bright yellow, small white square patch on the forehead shaped like a pixel, tiny pink collar with a gold pixel-shaped tag, unimpressed half-closed eyelids, suspicious stare`
 
 ## El Manager
