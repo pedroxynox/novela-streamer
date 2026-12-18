@@ -38,7 +38,7 @@
 ## Bruno (novio y moderador)
 
 - **Rol:** novio de Lulú y moderador del chat. Esconde algo.
-- **ADN:** `BRUNO, 23-year-old young man, tall athletic body, huge square jaw, oversized perfect shiny white smile, slicked-back jet-black hair with a single curl on the forehead, always wearing black rectangular sunglasses, black leather jacket over a tight white t-shirt, silver chain necklace, dark jeans, white sneakers`
+- **ADN:** `BRUNO, adult man in his twenties, tall cartoon body, huge square jaw, oversized perfect shiny white smile, slicked-back jet-black hair with a single curl on the forehead, always wearing black rectangular sunglasses, black jacket over a plain white t-shirt, silver chain necklace, dark jeans, white sneakers`
 
 ## Doña Chela (abuela)
 
