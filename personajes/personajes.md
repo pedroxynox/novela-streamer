@@ -37,8 +37,11 @@
 
 ## Bruno (novio y moderador)
 
-- **Rol:** novio de Lulú y moderador del chat. Esconde algo.
-- **ADN:** `BRUNO, adult man in his twenties, tall cartoon body, huge square jaw, oversized perfect shiny white smile, slicked-back jet-black hair with a single curl on the forehead, always wearing black rectangular sunglasses, black jacket over a plain white t-shirt, silver chain necklace, dark jeans, white sneakers`
+- **Rol:** novio de Lulú y moderador del chat. Esconde algo. Es un galán "chistoso": se cree irresistible y eso hace su engaño más absurdo.
+- **Nunca se quita los lentes.** Sus ojos se guardan para un capítulo clave.
+- **Fotos de referencia** (en `referencias/imagenes/`): siempre subir `bruno-01-cuerpo.webp` + la expresión del clip.
+- **Palabras que probablemente activaron el filtro de Muse (evitar):** tight, athletic, leather, finger guns, edad exacta.
+- **ADN:** `BRUNO, adult cartoon man, family-friendly, big square chin, huge bright white smile, black hair combed back in a tall pompadour with one curl on the forehead, black rectangular sunglasses always on, black bomber jacket with silver zipper and a zipper pocket on the left sleeve, plain white t-shirt, silver chain necklace with a dog tag pendant, dark blue jeans, white sneakers`
 
 ## Doña Chela (abuela)
 

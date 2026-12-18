@@ -82,15 +82,22 @@ Opcional, si Muse logra varias vistas en una sola imagen. Sube la Hoja 0 y la Ho
 
 ## BRUNO
 
-### Hoja 1: cuerpo completo (`bruno-01-cuerpo.png`)
+Hoja aprobada: `bruno-01-cuerpo.webp` (4 vistas + primeros planos de cara, collar y tenis).
+
+### Expresiones, una por imagen
+Sube `bruno-01-cuerpo.webp` como referencia y cambia `EXPRESIÓN` al final:
 ```
-3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Character reference sheet of BRUNO, adult man in his twenties, tall cartoon body, huge square jaw, oversized perfect shiny white smile, slicked-back jet-black hair with a single curl on the forehead, always wearing black rectangular sunglasses, black jacket over a plain white t-shirt, silver chain necklace, dark jeans, white sneakers. Full body turnaround: front view, three-quarter view, side profile, back view, neutral standing pose, plain light gray background, consistent design in all views, no text.
+3D animated cartoon character, Pixar-style, family-friendly, vibrant colors, soft cinematic lighting, high detail. Close-up portrait of BRUNO, same character and same face as the reference image, big square chin, huge bright white smile, black hair combed back in a tall pompadour with one curl on the forehead, black rectangular sunglasses always on, black bomber jacket, plain white t-shirt, silver chain necklace with a dog tag pendant. Plain light gray background, vertical 9:16 framing, no text. Expression: EXPRESIÓN
 ```
 
-### Hoja 2: expresiones (`bruno-02-expresiones.png`)
-```
-3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Expression sheet of BRUNO, same character as the reference image, black rectangular sunglasses always on. Six close-up head shots in a grid: confident smile giving a thumbs up, nervous sweating, guilty look away, fake innocent smile, angry shouting, sinister half smile. Plain light gray background, no text.
-```
+| Expresión | Texto para el prompt | Archivo |
+|---|---|---|
+| Galán | `confident charming smile giving a thumbs up` | `bruno-exp-galan.webp` |
+| Nervioso | `nervous with exaggerated cartoon sweat drops` | `bruno-exp-nervioso.webp` |
+| Culpable | `guilty look away, awkward smile` | `bruno-exp-culpable.webp` |
+| Falso inocente | `fake innocent smile, hands raised` | `bruno-exp-inocente.webp` |
+| Furioso | `angry shouting` | `bruno-exp-furia.webp` |
+| Siniestro | `sinister half smile` | `bruno-exp-siniestro.webp` |
 
 ---
 
