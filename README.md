@@ -35,3 +35,4 @@ Lulú Glitch, streamer de videojuegos de 20 años, descubre que lo que escribe e
 - [x] País de publicación: Brasil
 - [x] Idioma: diálogos en español con subtítulos en español
 - [ ] Capítulo 1: 12 clips generados y unidos (120 s), falta la revisión final de Pedro y publicar (`capitulos/capitulo-01.md`)
+- [ ] Capítulo 2: guion listo, 20 clips (`capitulos/capitulo-02.md`), falta generar los clips
