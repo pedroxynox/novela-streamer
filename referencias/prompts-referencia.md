@@ -5,7 +5,7 @@ Estas imágenes son la "base" de la serie. Se generan en **Muse** y luego se sub
 ## Cómo usarlos
 
 1. **Genera primero la cara de Lulú (Hoja 0).** Repite hasta que te encante. Esa imagen manda sobre todas las demás.
-2. Para las demás hojas de Lulú, **sube la Hoja 0 (o la 1) como referencia** junto con el prompt.
+2. Luego genera la **Hoja 1A (cuerpo completo de frente)** subiendo la cara como referencia. Para las demás hojas sube la cara y el cuerpo como referencia.
 3. Haz lo mismo con cada personaje: primero la hoja de cuerpo completo y luego las expresiones usando la primera como referencia.
 4. Los escenarios se generan **vacíos, sin personajes**, para combinarlos después.
 5. Guarda las imágenes elegidas en la carpeta `referencias/imagenes/` con el nombre indicado.
@@ -32,8 +32,15 @@ Genera esta primero. Es más fácil juzgar si la cara se ve humana en un primer 
 ```
 Cuando te guste la cara, súbela como referencia para la Hoja 1.
 
-### Hoja 1: cuerpo completo (`lulu-01-cuerpo.png`)
-Sube la Hoja 0 como referencia.
+### Hoja 1A: cuerpo completo de frente (`lulu-01a-cuerpo-frente.png`)
+Sube la Hoja 0 (la cara) como referencia. Es una sola pose, más fácil de lograr que la hoja con 4 vistas.
+```
+3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Full body shot from head to toe of LULU GLITCH, same character and same face as the reference image, 20-year-old young woman, petite slim body, oversized head, huge sparkling dark brown eyes, extremely long thick eyelashes, small button nose, wide expressive mouth, small pink heart-shaped beauty mark under her LEFT eye, very long voluminous hot-pink neon hair with electric-blue streaks reaching her waist, giant white over-ear gaming headphones with glowing pink cat ears on top, oversized white hoodie with a red pixelated heart on the chest, sleeves covering half her hands, black leggings, chunky pink sneakers. Standing straight facing the camera, arms relaxed at her sides, whole body visible including feet and sneakers, camera far away at waist height, wide shot, plain light gray background, no text.
+```
+Si sigue saliendo solo la cara, agrega al final: `Not a selfie, not a close-up, not a portrait, the full body and shoes must be visible.`
+
+### Hoja 1: cuerpo completo en 4 vistas (`lulu-01-cuerpo.png`)
+Sube la Hoja 0 y la Hoja 1A como referencia.
 ```
 3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Character reference sheet of LULU GLITCH, 20-year-old young woman, petite slim body, oversized head, huge sparkling dark brown eyes, extremely long thick eyelashes, small button nose, wide expressive mouth, small pink heart-shaped beauty mark under her LEFT eye, very long voluminous hot-pink neon hair with electric-blue streaks reaching her waist, giant white over-ear gaming headphones with glowing pink cat ears on top, oversized white hoodie with a red pixelated heart on the chest, sleeves covering half her hands, black leggings, chunky pink sneakers. Full body turnaround: front view, three-quarter view, side profile, back view, neutral standing pose, plain light gray background, consistent design in all views, no text.
 ```
