@@ -7,7 +7,7 @@
 - **Clip 1 = gancho:** arranca en el momento más fuerte. Nada de "hola chicos".
 - **Último clip = cliffhanger:** revelación a medias, mensaje de @SinNombre o Mr. Pixel mirando a cámara.
 - **Diálogo:** 1–2 frases por clip, máximo ~20–25 palabras. Muy dramático y exagerado, en tono de telenovela seria.
-- **Subtítulos grandes** en todos los clips.
+- **Idioma:** diálogos en español (voz generada en Muse) con **subtítulos grandes en español** en todos los clips. El subtítulo repite exactamente lo que dice el personaje.
 - Formato vertical **9:16**.
 
 ## Continuidad
