@@ -6,7 +6,7 @@ Resumen de las reglas oficiales de TikTok que afectan a esta serie (revisado en 
 
 - Paga por videos **originales de más de 1 minuto**. Nuestros capítulos de 7–9 clips (70–90 s) cumplen. Nunca publicar un capítulo de menos de 60 s.
 - Requisitos de cuenta: **18 años o más**, **10,000 seguidores**, **100,000 visualizaciones en los últimos 30 días**, cuenta personal (no de empresa) y sin infracciones.
-- Solo disponible en **Estados Unidos, Reino Unido, Alemania, Japón, Corea del Sur, Francia, México y Brasil**. Hay que vivir y tener la cuenta registrada en uno de esos países.
+- Solo disponible en **Estados Unidos, Reino Unido, Alemania, Japón, Corea del Sur, Francia, México y Brasil**. Hay que vivir y tener la cuenta registrada en uno de esos países. **Nuestro caso: Brasil ✅**
 - La recompensa se calcula con cuatro métricas: originalidad, tiempo de reproducción, valor de búsqueda e interacción del público.
 - Videos que NO cuentan: contenido copiado o con poca aportación propia, pantallas divididas, reacciones sin sentido, imágenes de baja calidad y videos tipo presentación de fotos.
 

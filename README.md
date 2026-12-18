@@ -1,7 +1,8 @@
-# NO APAGUES EL LIVE (título provisional)
+# NO APAGUES EL LIVE
 
-Serie de micro-novelas para TikTok, generada con **Muse** (clips de 10 s máximo, con imágenes de referencia).
+Serie de micro-novelas para TikTok, generada con **Muse** (fotos de referencia y clips de 10 s máximo).
 
+- **Publicación:** desde Brasil (país incluido en el programa Creator Rewards).
 - **Género:** drama serio de telenovela + suspenso + fantasía clara (el chat cambia la realidad).
 - **Estilo:** animación 3D tipo Pixar, muy exagerada.
 - **Formato:** 7–9 clips por capítulo (70–90 s), subtítulos grandes, todo generado en Muse (imagen, voz y diálogo).
@@ -29,5 +30,8 @@ Lulú Glitch, streamer de videojuegos de 20 años, descubre que lo que escribe e
 - [x] Protagonista: Lulú Glitch, mujer, 20 años, streamer de videojuegos
 - [x] Estilo visual y fichas de personajes
 - [ ] Generar y elegir fotos de referencia
-- [ ] Título definitivo
+- [x] Título definitivo: NO APAGUES EL LIVE
+- [x] Herramienta para fotos y videos: Muse
+- [x] País de publicación: Brasil
+- [ ] Idioma de los diálogos
 - [ ] Capítulo 1
