@@ -77,7 +77,7 @@
   | Bufido | `pixel-exp-bufido.webp` |
   | Habla (cap. 5) | `pixel-exp-habla.webp` |
 
-- **ADN:** `MR. PIXEL, very fat round gray cat, short fluffy fur, heterochromia: LEFT eye ice-blue and RIGHT eye bright yellow, small white square patch on the forehead shaped like a pixel, tiny pink collar with a gold pixel-shaped tag, unimpressed half-closed eyelids, suspicious stare`
+- **ADN:** `MR. PIXEL, very fat round gray cat, short fluffy fur, heterochromia: LEFT eye ice-blue and RIGHT eye bright yellow, small white pixelated cross-shaped patch on the forehead, tiny pink collar with a gold pixel-shaped tag, unimpressed half-closed eyelids, suspicious stare`
 
 ## El Manager
 
