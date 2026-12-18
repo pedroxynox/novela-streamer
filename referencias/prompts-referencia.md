@@ -84,12 +84,12 @@ Opcional, si Muse logra varias vistas en una sola imagen. Sube la Hoja 0 y la Ho
 
 ### Hoja 1: cuerpo completo (`bruno-01-cuerpo.png`)
 ```
-3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Character reference sheet of BRUNO, 23-year-old young man, tall athletic body, huge square jaw, oversized perfect shiny white smile, slicked-back jet-black hair with a single curl on the forehead, always wearing black rectangular sunglasses, black leather jacket over a tight white t-shirt, silver chain necklace, dark jeans. Full body turnaround: front view, three-quarter view, side profile, back view, neutral standing pose, plain light gray background, consistent design in all views, no text.
+3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Character reference sheet of BRUNO, 23-year-old young man, tall athletic body, huge square jaw, oversized perfect shiny white smile, slicked-back jet-black hair with a single curl on the forehead, always wearing black rectangular sunglasses, black leather jacket over a tight white t-shirt, silver chain necklace, dark jeans, white sneakers. Full body turnaround: front view, three-quarter view, side profile, back view, neutral standing pose, plain light gray background, consistent design in all views, no text.
 ```
 
 ### Hoja 2: expresiones (`bruno-02-expresiones.png`)
 ```
-3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Expression sheet of BRUNO, same character as the reference image, black rectangular sunglasses always on. Six close-up head shots in a grid: charming wink smile, nervous sweating, guilty look away, fake innocent smile, angry shouting, sinister half smile. Plain light gray background, no text.
+3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Expression sheet of BRUNO, same character as the reference image, black rectangular sunglasses always on. Six close-up head shots in a grid: charming smile with finger guns, nervous sweating, guilty look away, fake innocent smile, angry shouting, sinister half smile. Plain light gray background, no text.
 ```
 
 ---
