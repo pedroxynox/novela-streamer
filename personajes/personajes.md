@@ -9,7 +9,18 @@
 - **Nombre real:** Lourdes Peña. **Edad:** 20 años (siempre adulta, importante para TikTok).
 - **Trabajo:** streamer de videojuegos. Juega "Reino Pixel", un juego inventado (no usamos juegos reales por derechos de autor).
 - **Personalidad:** dramática al máximo, grita, llora exagerado, le habla al chat como si fuera su familia. Dulce en cámara, fría fuera de ella.
-- **ADN:** `LULU GLITCH, 20-year-old young woman, petite slim body, oversized head, huge sparkling dark brown eyes, extremely long thick eyelashes, small button nose, wide expressive mouth, small pink heart-shaped beauty mark under her LEFT eye, very long voluminous wavy hot-pink neon hair with electric-blue streaks reaching her waist, giant white over-ear gaming headphones with white cat ears with glowing pink inner lining on top, oversized white hoodie with a red pixelated heart on the chest, sleeves covering half her hands, black leggings, chunky pink and white sneakers`
+- **Fotos de referencia** (en `referencias/imagenes/`): siempre subir `lulu-01-cuerpo.webp` + la expresión del clip.
+
+  | Emoción del clip | Imagen |
+  |---|---|
+  | Grito, shock | `lulu-exp-grito.webp` |
+  | Llanto | `lulu-exp-llanto.webp` |
+  | Dulce, hablando al chat | `lulu-exp-dulce.webp` |
+  | Preocupada, nerviosa | `lulu-exp-miedo.webp` |
+  | Furiosa | `lulu-exp-furia.webp` |
+  | Pícara, intrigante | `lulu-exp-sospecha.webp` |
+
+- **ADN:** `LULU GLITCH, 20-year-old young woman, petite slim body, oversized head, huge sparkling dark brown eyes, extremely long thick eyelashes, small button nose, wide expressive mouth, small pink heart-shaped beauty mark under her LEFT eye, very long voluminous wavy hot-pink neon hair with electric-blue streaks reaching her waist, giant white over-ear gaming headphones with white cat ears with glowing pink inner lining on top and a glowing pink pixel heart on the ear cups, silver hoop earrings with a small pink heart charm, black cord necklace with a silver pixel heart pendant, oversized white hoodie with a red pixelated heart on the chest, sleeves covering half her hands, black leggings, chunky pink and white sneakers`
 
 ## @SinNombre (usuario misterioso)
 
