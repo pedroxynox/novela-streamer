@@ -66,7 +66,7 @@
 
 - **Rol:** la mascota de Lulú. Siempre está en el cuarto de stream mirando todo. Parece que sabe más de lo que debería, y en el capítulo 5 dice una palabra. Sirve para el suspenso y para cerrar episodios con su mirada.
 - **Lados de los ojos:** el ojo izquierdo (azul hielo) se ve a la derecha de la imagen cuando mira de frente.
-- **Fotos de referencia** (pendientes, en `referencias/imagenes/`): siempre subir `pixel-01-cuerpo.webp` + la expresión del clip.
+- **Fotos de referencia** (en `referencias/imagenes/`): siempre subir `pixel-01-cuerpo.webp` + la expresión del clip.
 
   | Emoción del clip | Imagen |
   |---|---|
