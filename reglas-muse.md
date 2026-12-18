@@ -12,7 +12,7 @@
 
 ## Continuidad
 
-1. **Siempre subir a Muse la foto de referencia** de cada personaje que aparece en el clip (carpeta `referencias/imagenes/`).
+1. **Muse lee las imágenes directamente del repo** (rama `main`). Cada prompt empieza con la línea `Reference images from the GitHub repository pedroxynox/novela-streamer, branch main: ...` con la ruta de cada imagen del clip (carpeta `referencias/imagenes/`). Las imágenes nuevas tienen que estar fusionadas en `main` antes de usarlas.
 2. Copiar el **bloque ADN** del personaje (`personajes/`) y del escenario (`escenarios/`) idéntico en cada prompt.
 3. El final de cada clip describe cómo empieza el siguiente: misma pose, mismo lugar, misma luz.
 4. Un solo escenario y 1–2 personajes por clip.
@@ -22,8 +22,8 @@
 
 ```
 CLIP X — [escenario] — [segundos]
-Referencias a subir: [imágenes]
-Prompt Muse: [estilo] + [ADN personaje] + [ADN escenario] + [acción] + [cámara] + [luz]
+Imágenes del repo: [rutas]
+Prompt Muse: [línea de imágenes del repo] + [estilo] + [ADN personaje] + [ADN escenario] + [acción] + [cámara] + [luz]
 Diálogo (voz en Muse): "..."
 Subtítulo: "..."
 Termina con: [pose/encuadre final que enlaza con el siguiente clip]
