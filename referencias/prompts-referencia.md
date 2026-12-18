@@ -174,7 +174,9 @@ Sube `pixel-01-cuerpo.webp` como referencia y cambia `EXPRESIÓN` al final:
 
 ## @SINNOMBRE (el chat)
 
-La pantalla del chat no lleva logos ni nombres de plataformas reales. El texto de @SinNombre usa siempre su ADN.
+La pantalla del chat no lleva logos ni nombres de plataformas reales. El texto de @SinNombre usa siempre su ADN. Los mensajes del chat van en español.
+
+**Imagen aprobada:** `sinnombre-01-chat.webp` (contador: 12,437 espectadores). La pantalla es un primer plano: en los planos generales del cuarto el chat sigue a un lado del monitor curvo.
 
 **Prompt negativo para el chat:**
 ```
@@ -183,13 +185,13 @@ blood, dripping letters, gore, real platform logos, brand names, photorealistic,
 
 ### Mensaje del Capítulo 1 (`sinnombre-01-chat.webp`)
 ```
-3D animated environment, Pixar-style, vibrant saturated colors, cinematic lighting, high detail, 8k render, family-friendly, no characters. Close-up of a computer monitor showing a generic unbranded live streaming chat, no logos, dark purple background, pink and purple neon glow around the screen edges, a small red LIVE badge and a viewer counter at the top, normal chat messages in soft pastel colors with short invented usernames and cute pixel heart emotes. In the center, one message is much bigger than all the others: chat message from user "@SinNombre" in glowing red glitch text, pixel distortion, flickering scanlines, digital static around the letters. The message says exactly: "Tu novio te miente". The other messages around it turn gray and freeze, ominous mood. Vertical 9:16 framing.
+3D animated environment, Pixar-style, vibrant saturated colors, cinematic lighting, high detail, 8k render, family-friendly, no characters. Close-up of a computer monitor showing a generic unbranded live streaming chat, no logos, dark purple background, pink and purple neon glow around the screen edges, a small red LIVE badge and a viewer counter at the top, normal chat messages in soft pastel colors with short invented usernames and cute pixel heart emotes, all chat messages written in Spanish. In the center, one message is much bigger than all the others: chat message from user "@SinNombre" in glowing red glitch text, pixel distortion, flickering scanlines, digital static around the letters. The message says exactly: "Tu novio te miente". The other messages around it turn gray and freeze, ominous mood. Vertical 9:16 framing.
 ```
 
 ### Versión sin frase (`sinnombre-02-vacio.webp`)
 Respaldo por si Muse escribe mal la frase. Sirve para cualquier capítulo: el mensaje se agrega en el prompt del clip o en la edición.
 ```
-3D animated environment, Pixar-style, vibrant saturated colors, cinematic lighting, high detail, 8k render, family-friendly, no characters. Close-up of a computer monitor showing a generic unbranded live streaming chat, no logos, dark purple background, pink and purple neon glow around the screen edges, a small red LIVE badge and a viewer counter at the top, normal chat messages in soft pastel colors with short invented usernames and cute pixel heart emotes. In the center, one large empty message box with the username "@SinNombre" in glowing red glitch text, pixel distortion, flickering scanlines, digital static around the letters, the message area below the username is blank, only red static. The other messages around it turn gray and freeze, ominous mood. Vertical 9:16 framing.
+3D animated environment, Pixar-style, vibrant saturated colors, cinematic lighting, high detail, 8k render, family-friendly, no characters. Close-up of a computer monitor showing a generic unbranded live streaming chat, no logos, dark purple background, pink and purple neon glow around the screen edges, a small red LIVE badge and a viewer counter at the top, normal chat messages in soft pastel colors with short invented usernames and cute pixel heart emotes, all chat messages written in Spanish. In the center, one large empty message box with the username "@SinNombre" in glowing red glitch text, pixel distortion, flickering scanlines, digital static around the letters, the message area below the username is blank, only red static. The other messages around it turn gray and freeze, ominous mood. Vertical 9:16 framing.
 ```
 
 ---
