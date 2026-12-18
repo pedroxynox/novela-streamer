@@ -1,6 +1,6 @@
 # Personajes (fichas fijas)
 
-> Estilo de toda la serie: animación 3D estilo Pixar con humanos creíbles (proporciones naturales, piel con textura). Lo exagerado va en el pelo, la ropa, los colores y las expresiones, no en la anatomía. Mr. Pixel sí es caricaturesco.
+> Estilo de toda la serie: animación 3D estilo Pixar MUY exagerada (cabezas grandes, ojos enormes, proporciones de caricatura, colores saturados). Todos los humanos tienen ojos cafés oscuros o negros. Mr. Pixel conserva sus ojos de dos colores porque son parte de la trama.
 > El bloque **ADN** de cada personaje se copia IDÉNTICO en cada prompt. No cambiar ni una palabra.
 > Los prompts para generar las fotos de referencia están en `referencias/prompts-referencia.md`.
 
@@ -9,7 +9,7 @@
 - **Nombre real:** Lourdes Peña. **Edad:** 20 años (siempre adulta, importante para TikTok).
 - **Trabajo:** streamer de videojuegos. Juega "Reino Pixel", un juego inventado (no usamos juegos reales por derechos de autor).
 - **Personalidad:** dramática al máximo, grita, llora exagerado, le habla al chat como si fuera su familia. Dulce en cámara, fría fuera de ella.
-- **ADN:** `LULU GLITCH, 20-year-old young woman, slim body with natural human proportions, large expressive violet eyes, long dark eyelashes, defined eyebrows, natural small nose, full lips, small pink heart-shaped beauty mark under her LEFT eye, very long voluminous hot-pink neon hair with electric-blue streaks reaching her waist, giant white over-ear gaming headphones with glowing pink cat ears on top, oversized white hoodie with a red pixelated heart on the chest, sleeves covering half her hands, black leggings, chunky pink sneakers`
+- **ADN:** `LULU GLITCH, 20-year-old young woman, petite slim body, oversized head, huge sparkling dark brown eyes, extremely long thick eyelashes, small button nose, wide expressive mouth, small pink heart-shaped beauty mark under her LEFT eye, very long voluminous hot-pink neon hair with electric-blue streaks reaching her waist, giant white over-ear gaming headphones with glowing pink cat ears on top, oversized white hoodie with a red pixelated heart on the chest, sleeves covering half her hands, black leggings, chunky pink sneakers`
 
 ## @SinNombre (usuario misterioso)
 
@@ -21,23 +21,23 @@
 
 - **Rol:** streamer que desapareció en pleno live hace 20 años. Aparece en fotos viejas (cap. 7) y como figura digital (cap. 9–10).
 - **Detalle clave:** no ha envejecido (quedó atrapada a los 22 años). Tiene el MISMO lunar de corazón que Lulú, que es la pista visual.
-- **ADN:** `ESTRELLA PENA, 22-year-old young woman, slim body with natural human proportions, large expressive violet eyes, long dark eyelashes, defined eyebrows, small pink heart-shaped beauty mark under her LEFT eye, long straight black hair with one hot-pink streak and side bangs, early-2000s style, black hoodie with a silver star on the chest, old silver webcam headset with microphone`
+- **ADN:** `ESTRELLA PENA, 22-year-old young woman, petite slim body, oversized head, huge sparkling dark brown eyes, extremely long eyelashes, small pink heart-shaped beauty mark under her LEFT eye, long straight black hair with one hot-pink streak and side bangs, early-2000s style, black hoodie with a silver star on the chest, old silver webcam headset with microphone`
 - **Versión atrapada:** se agrega `, translucent digital body made of glowing pink pixels, scanlines, glitch effect`
 
 ## Bruno (novio y moderador)
 
 - **Rol:** novio de Lulú y moderador del chat. Esconde algo.
-- **ADN:** `BRUNO, 23-year-old young man, tall athletic body, strong square jaw, bright perfect white smile, slicked-back jet-black hair with a single curl on the forehead, always wearing black rectangular sunglasses, black leather jacket over a tight white t-shirt, silver chain necklace, dark jeans`
+- **ADN:** `BRUNO, 23-year-old young man, tall athletic body, huge square jaw, oversized perfect shiny white smile, slicked-back jet-black hair with a single curl on the forehead, always wearing black rectangular sunglasses, black leather jacket over a tight white t-shirt, silver chain necklace, dark jeans`
 
 ## Doña Chela (abuela)
 
 - **Rol:** sabe la verdad desde el principio. Protectora, chismosa y sabia.
-- **ADN:** `DONA CHELA, 75-year-old tiny grandmother, very short and round body, huge round glasses that magnify her eyes, curly white hair with pink hair rollers, rosy cheeks, gold tooth, colorful floral apron over a purple dress, fuzzy pink slippers, always holding a pink flip-flop sandal in one hand`
+- **ADN:** `DONA CHELA, 75-year-old tiny grandmother, very short and round body, huge round glasses that magnify her dark brown eyes, curly white hair with pink hair rollers, rosy cheeks, gold tooth, colorful floral apron over a purple dress, fuzzy pink slippers, always holding a pink flip-flop sandal in one hand`
 
 ## Krystal Diamond (streamer rival)
 
 - **Rol:** rival celosa y venenosa. Tiene más dinero pero menos seguidores que Lulú.
-- **ADN:** `KRYSTAL DIAMOND, 22-year-old young woman, tall slim body, sharp narrow emerald-green eyes, arched eyebrows, full glossy lips with evil smirk, enormous voluminous platinum-gold hair styled high, extremely long golden nails, gold sequin jacket, gold hoop earrings, diamond choker, white boots`
+- **ADN:** `KRYSTAL DIAMOND, 22-year-old young woman, tall slim body, oversized head, sharp narrow jet-black eyes, arched eyebrows, huge glossy lips with evil smirk, enormous voluminous platinum-gold hair styled high, extremely long golden nails, gold sequin jacket, gold hoop earrings, diamond choker, white boots`
 
 ## Mr. Pixel (el gato de Lulú)
 
@@ -47,4 +47,4 @@
 ## El Manager
 
 - **Rol:** representante de Lulú. ¿Aliado o traidor? Vende los lives a alguien desconocido.
-- **ADN:** `THE MANAGER, 50-year-old man, short round body, big bald head, thin curled mustache, tiny round tinted glasses, shiny purple suit with gold buttons, gold rings on every finger, phone always in one hand and a stack of cash in the other`
+- **ADN:** `THE MANAGER, 50-year-old man, short round body, big bald head, thin curled mustache, tiny round tinted glasses over small beady black eyes, shiny purple suit with gold buttons, gold rings on every finger, phone always in one hand and a stack of cash in the other`
