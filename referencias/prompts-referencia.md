@@ -1,6 +1,6 @@
 # Prompts para las fotos de referencia
 
-Estas imágenes son la "base" de la serie: luego se suben a Muse como referencia para que cada clip mantenga la misma cara y los mismos rasgos.
+Estas imágenes son la "base" de la serie. Se generan en **Muse** y luego se suben de nuevo a Muse como referencia para que cada clip mantenga la misma cara y los mismos rasgos.
 
 ## Cómo usarlos
 
