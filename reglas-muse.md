@@ -3,24 +3,28 @@
 ## Formato
 
 - Cada clip dura **10 segundos máximo**.
-- Un capítulo = **6 a 8 clips** (60–80 s en TikTok).
+- Un capítulo = **7 a 9 clips** (70–90 s). Nunca menos de 60 s, porque TikTok solo paga videos de más de 1 minuto.
 - **Clip 1 = gancho:** arranca en el momento más fuerte. Nada de "hola chicos".
-- **Último clip = cliffhanger:** revelación a medias, mensaje rojo en el chat o el gato mirando a cámara.
-- **Diálogo:** 1–2 frases por clip, máximo ~20–25 palabras. Muy dramático y exagerado.
+- **Último clip = cliffhanger:** revelación a medias, mensaje de @SinNombre o Mr. Pixel mirando a cámara.
+- **Diálogo:** 1–2 frases por clip, máximo ~20–25 palabras. Muy dramático y exagerado, en tono de telenovela seria.
+- **Subtítulos grandes** en todos los clips.
+- Formato vertical **9:16**.
 
 ## Continuidad
 
-1. Copiar la **ficha fija** del personaje (carpeta `personajes/`) idéntica en cada prompt.
-2. Copiar la **ficha fija** del escenario (carpeta `escenarios/`) idéntica en cada prompt.
+1. **Siempre subir a Muse la foto de referencia** de cada personaje que aparece en el clip (carpeta `referencias/imagenes/`).
+2. Copiar el **bloque ADN** del personaje (`personajes/`) y del escenario (`escenarios/`) idéntico en cada prompt.
 3. El final de cada clip describe cómo empieza el siguiente: misma pose, mismo lugar, misma luz.
 4. Un solo escenario y 1–2 personajes por clip.
-5. Mismo estilo visual siempre: animación 3D estilo Pixar, colores saturados.
+5. Luz: neón rosa/morado dentro del live; azul frío y oscuro fuera del live.
 
 ## Plantilla de clip
 
 ```
-CLIP X — [escenario]
-Prompt Muse: [ficha personaje] + [ficha escenario] + [acción] + [cámara] + [luz]
-Diálogo: "..."
+CLIP X — [escenario] — [segundos]
+Referencias a subir: [imágenes]
+Prompt Muse: [estilo] + [ADN personaje] + [ADN escenario] + [acción] + [cámara] + [luz]
+Diálogo (voz en Muse): "..."
+Subtítulo: "..."
 Termina con: [pose/encuadre final que enlaza con el siguiente clip]
 ```

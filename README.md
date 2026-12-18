@@ -1,27 +1,33 @@
-# EN VIVO HASTA LA MUERTE (título provisional)
+# NO APAGUES EL LIVE (título provisional)
 
-Serie de micro-novelas para TikTok, generada con **Muse** (clips de 10 s máximo).
+Serie de micro-novelas para TikTok, generada con **Muse** (clips de 10 s máximo, con imágenes de referencia).
 
-**Género:** drama + suspenso absurdo + toque de fantasía.
+- **Género:** drama serio de telenovela + suspenso + fantasía clara (el chat cambia la realidad).
+- **Estilo:** animación 3D tipo Pixar, muy exagerada.
+- **Formato:** 7–9 clips por capítulo (70–90 s), subtítulos grandes, todo generado en Muse (imagen, voz y diálogo).
+- **Público:** apto para TikTok y pensado para monetizar (ver `tiktok-reglas.md`).
 
 ## Premisa
 
-Una streamer famosa descubre que lo que escribe un usuario misterioso en su chat se vuelve realidad. Si apaga el live, algo terrible pasa. Su vida privada se desmorona frente a miles de espectadores.
+Lulú Glitch, streamer de videojuegos de 20 años, descubre que lo que escribe el usuario misterioso @SinNombre en su chat se vuelve realidad. Si apaga el live, algo terrible pasa. Su vida privada se desmorona frente a miles de espectadores.
 
 ## Estructura del repo
 
-| Carpeta | Contenido |
+| Archivo / carpeta | Contenido |
 |---|---|
-| `personajes/` | Fichas fijas de cada personaje (descripción visual para copiar en cada prompt) |
-| `escenarios/` | Fichas fijas de cada lugar |
+| `personajes/` | Fichas y bloque ADN de cada personaje |
+| `escenarios/` | Fichas y bloque ADN de cada lugar |
+| `referencias/prompts-referencia.md` | Prompts para generar las fotos de referencia |
+| `referencias/imagenes/` | Las fotos de referencia elegidas |
 | `capitulos/` | Guion de cada capítulo, clip por clip |
 | `temporada-1.md` | Arco general de la temporada |
 | `reglas-muse.md` | Reglas de formato y continuidad |
+| `tiktok-reglas.md` | Reglas de TikTok para publicar y monetizar |
 
-## Pendientes por definir
+## Estado
 
-- [ ] ¿Protagonista mujer (Lulú) o hombre?
-- [ ] ¿Humana estilo Pixar u otra cosa (fruta, animal, celular con cara)?
-- [ ] ¿Qué tipo de streams hace? (gaming, cocina, ASMR, maquillaje, mukbang)
-- [ ] ¿Se queda el misterio de la madre como explicación de @SinNombre?
+- [x] Protagonista: Lulú Glitch, mujer, 20 años, streamer de videojuegos
+- [x] Estilo visual y fichas de personajes
+- [ ] Generar y elegir fotos de referencia
 - [ ] Título definitivo
+- [ ] Capítulo 1
