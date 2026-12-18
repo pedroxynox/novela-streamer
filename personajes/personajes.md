@@ -40,6 +40,15 @@
 - **Rol:** novio de Lulú y moderador del chat. Esconde algo. Es un galán "chistoso": se cree irresistible y eso hace su engaño más absurdo.
 - **Nunca se quita los lentes.** Sus ojos se guardan para un capítulo clave.
 - **Fotos de referencia** (en `referencias/imagenes/`): siempre subir `bruno-01-cuerpo.webp` + la expresión del clip.
+
+  | Emoción del clip | Imagen |
+  |---|---|
+  | Galán, coqueto | `bruno-exp-galan.webp` |
+  | Nervioso, descubierto | `bruno-exp-nervioso.webp` |
+  | Pícaro, escondiendo algo | `bruno-exp-culpable.webp` |
+  | "Yo no fui" | `bruno-exp-inocente.webp` |
+  | Furioso | `bruno-exp-furia.webp` |
+  | Siniestro | `bruno-exp-siniestro.webp` |
 - **Palabras que probablemente activaron el filtro de Muse (evitar):** tight, athletic, leather, finger guns, edad exacta.
 - **ADN:** `BRUNO, adult cartoon man, family-friendly, big square chin, huge bright white smile, black hair combed back in a tall pompadour with one curl on the forehead, black rectangular sunglasses always on, black bomber jacket with silver zipper and a zipper pocket on the left sleeve, plain white t-shirt, silver chain necklace with a dog tag pendant, dark blue jeans, white sneakers`
 

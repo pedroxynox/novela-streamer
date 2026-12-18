@@ -29,7 +29,7 @@ Lulú Glitch, streamer de videojuegos de 20 años, descubre que lo que escribe e
 
 - [x] Protagonista: Lulú Glitch, mujer, 20 años, streamer de videojuegos
 - [x] Estilo visual y fichas de personajes
-- [ ] Generar y elegir fotos de referencia (Lulú: cara, 4 vistas y expresiones ✅)
+- [ ] Generar y elegir fotos de referencia (Lulú ✅, Bruno ✅, cuarto: plano general ✅, vista webcam pendiente de quitar peluches con marca)
 - [x] Título definitivo: NO APAGUES EL LIVE
 - [x] Herramienta para fotos y videos: Muse
 - [x] País de publicación: Brasil
