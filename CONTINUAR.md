@@ -6,7 +6,7 @@ Copiar y pegar todo el bloque de abajo al iniciar una sesión nueva.
 Hola. Estamos creando juntos una serie de micronovelas para TikTok llamada "NO APAGUES EL LIVE". Todo el proyecto está en mi repo de GitHub pedroxynox/novela-streamer (privado). Clónalo y antes de responder lee README.md, personajes/personajes.md, escenarios/escenarios.md, referencias/prompts-referencia.md, reglas-muse.md, temporada-1.md y tiktok-reglas.md. Revisa también las imágenes de referencias/imagenes/ para ver cómo son los personajes.
 
 CONTEXTO
-- Genero las imágenes y los videos con Muse: clips de 10 segundos como máximo. Muse tiene acceso a este repo y toma las imágenes de referencia de referencias/imagenes/ (rama main), así que cada prompt empieza con la lista de rutas de las imágenes que usa.
+- Genero las imágenes y los videos con Muse: clips de 10 segundos como máximo, hasta 6 clips por mensaje, con un cupo semanal de vídeos (unir y editar clips no gasta cupo). Muse tiene acceso a este repo y toma las imágenes de referencia de referencias/imagenes/ (rama main), así que cada prompt empieza con la lista de rutas de las imágenes que usa.
 - Estilo: animación 3D tipo Pixar MUY exagerada (cabeza grande, ojos enormes, proporciones de caricatura). Ya probamos un estilo más humano y no me gustó. Todos los humanos tienen ojos cafés oscuros o negros.
 - Diálogos en español con subtítulos en español. Todo (imagen, voz y diálogo) lo genera Muse.
 - Publico desde Brasil y quiero monetizar con el Creator Rewards Program: los capítulos duran más de 1 minuto (de 7 a 9 clips de 10 s), son aptos para TikTok, no usan marcas ni personajes con licencia (nada de Hello Kitty, Kirby, Sanrio o Nintendo), no muestran sangre y llevan la etiqueta de contenido de IA.
@@ -23,9 +23,12 @@ CÓMO TRABAJAMOS
 ESTADO ACTUAL
 - Listo: Lulú (hoja de 4 vistas y 6 expresiones), Bruno (hoja de 4 vistas y 6 expresiones), Mr. Pixel (hoja y 6 expresiones), cuarto de stream en plano general (esc-cuarto-01).
 - Pendiente: la vista de la webcam del cuarto (esc-cuarto-02) todavía tiene en la repisa de arriba un gato blanco con moño (parece Hello Kitty) y un peluche rosa redondo (parece Kirby). Hay que quitarlos con una edición en Muse. No es urgente, porque la cabeza de Lulú tapa esa esquina.
-- Listo también: pantalla del chat de @SinNombre (sinnombre-01-chat). La versión sin frase (sinnombre-02-vacio) salió con el chat en inglés y hay que repetirla.
-- Siguiente paso: generar en Muse los 9 clips del Capítulo 1 (capitulos/capitulo-01.md) y revisarlos.
+- Listo también: pantalla del chat de @SinNombre (sinnombre-01-chat).
+- Capítulo 1: los 9 clips están generados y se sumaron 3 rellenos (capitulos/capitulo-01-relleno.md). Versión final: 12 clips, 120 s, 720x1280, en este orden: CLIP 1, CLIP 2, RELLENO A, CLIP 3, CLIP 4, RELLENO B, CLIP 5, CLIP 6, RELLENO C, CLIP 7, CLIP 8, CLIP 9. Existen versiones de 90 s, 120 s sin transiciones y 120,7 s con transiciones (reglas-muse.md, sección Transiciones). Los vídeos no están en el repo; el estado está en capitulos/capitulo-01.md.
+- Pendiente: Pedro revisa la versión de 120,7 s con transiciones (intensidad del glitch, cortes A/B/C, diálogos iguales a los subtítulos) y después se publica según capitulos/capitulo-01.md.
+- Pendiente: repetir sinnombre-02-vacio porque salió con el chat en inglés.
+- Siguiente paso: el siguiente capítulo según temporada-1.md, cuando Pedro lo pida.
 - Más adelante: Doña Chela, Krystal Diamond, el Manager, Estrella Peña (la madre, que es @SinNombre) y los demás escenarios, cuando aparezcan en la historia.
 
-Empieza confirmando que leíste el repo y resumiendo en pocas líneas dónde estamos. Luego seguimos con los clips del Capítulo 1.
+Empieza confirmando que leíste el repo y resumiendo en pocas líneas dónde estamos. Luego seguimos con lo pendiente del Capítulo 1 o con el siguiente capítulo, según lo que pida Pedro.
 ```

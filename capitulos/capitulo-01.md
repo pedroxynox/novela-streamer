@@ -1,6 +1,6 @@
 # Capítulo 1: El primer mensaje
 
-**Duración:** 9 clips de 10 s = 90 s. **Escenario:** cuarto de stream (dentro del live: neón rosa y morado).
+**Duración:** 9 clips de guion de 10 s = 90 s. Con los 3 rellenos, el capítulo final tiene 12 clips y dura 120 s. **Escenario:** cuarto de stream (dentro del live: neón rosa y morado).
 
 **Resumen:** en pleno live, @SinNombre escribe "Tu novio te miente". Luego escribe "Mira la puerta" y Bruno entra con labial rojo en el cuello. Lulú quiere apagar el live, pero el chat se llena de "NO APAGUES EL LIVE". Cierra con la mirada de Mr. Pixel.
 
@@ -14,11 +14,25 @@
 - Muse toma las imágenes directamente del repo (rama main): cada prompt empieza con la lista de rutas. Las imágenes tienen que estar fusionadas en main.
 - Generar los clips en orden. Si Muse deja usar el último cuadro del clip anterior, agrégalo también como referencia.
 
+## Estado de producción (2026-12-18)
+
+- **Los 9 clips están generados** en Muse con las imágenes de `referencias/imagenes/`. Los clips 1, 2 y 3 se generaron dos veces y se usaron las segundas tomas. Los clips 4 al 9 tienen una sola toma.
+- **Se agregaron 3 clips de relleno** (A, B y C), descritos en `capitulo-01-relleno.md`.
+- **Orden final (12 clips, 120 s):** CLIP 1, CLIP 2, RELLENO A, CLIP 3, CLIP 4, RELLENO B, CLIP 5, CLIP 6, RELLENO C, CLIP 7, CLIP 8, CLIP 9.
+- **Formato:** vertical 720x1280 con audio. Los rellenos llegaron en 576x1024 y se escalaron a 720x1280 al unir.
+- **Versiones unidas que existen:** 90 s (solo los 9 clips), 120 s sin transiciones y 120,7 s con transiciones.
+- **Transiciones aplicadas** (ver `reglas-muse.md`): glitch al entrar a los rellenos A y B, zoom de golpe del RELLENO B al CLIP 5, puente de audio del CLIP 6 al RELLENO C y congelado después del CLIP 8, antes del CLIP 9.
+- Los vídeos no se suben al repo (pesan entre 22 y 48 MB). Aquí solo queda el estado en texto.
+
+**Pendiente:** Pedro tiene que revisar la versión de 120,7 s con transiciones: la intensidad del glitch, los cortes de A, B y C, y que los diálogos coincidan con los subtítulos.
+
 ## Publicación
 
-- Título: **NO APAGUES EL LIVE | Capítulo 1: El primer mensaje**
+- **Portada:** vertical 1080x1920, hecha con un fotograma real de Lulú leyendo "Tu novio te miente".
+- **Título:** NO APAGUES EL LIVE | Capítulo 1: El primer mensaje
 - Activar la etiqueta **Contenido generado por IA**.
-- Hashtags: `#novela #animacion #IA #suspenso #streamer #noapaguesellive`
+- **Hashtags:** `#novela #animacion #IA #suspenso #streamer #noapaguesellive`
+- **Comentario fijado:** pedir teorías sobre quién es @SinNombre.
 
 ---
 
