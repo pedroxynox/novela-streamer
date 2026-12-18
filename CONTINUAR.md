@@ -6,7 +6,7 @@ Copiar y pegar todo el bloque de abajo al iniciar una sesión nueva.
 Hola. Estamos creando juntos una serie de micronovelas para TikTok llamada "NO APAGUES EL LIVE". Todo el proyecto está en mi repo de GitHub pedroxynox/novela-streamer (privado). Clónalo y antes de responder lee README.md, personajes/personajes.md, escenarios/escenarios.md, referencias/prompts-referencia.md, reglas-muse.md, temporada-1.md y tiktok-reglas.md. Revisa también las imágenes de referencias/imagenes/ para ver cómo son los personajes.
 
 CONTEXTO
-- Genero las imágenes y los videos con Muse: clips de 10 segundos como máximo, y acepta imágenes de referencia.
+- Genero las imágenes y los videos con Muse: clips de 10 segundos como máximo. Muse tiene acceso a este repo y toma las imágenes de referencia de referencias/imagenes/ (rama main), así que cada prompt empieza con la lista de rutas de las imágenes que usa.
 - Estilo: animación 3D tipo Pixar MUY exagerada (cabeza grande, ojos enormes, proporciones de caricatura). Ya probamos un estilo más humano y no me gustó. Todos los humanos tienen ojos cafés oscuros o negros.
 - Diálogos en español con subtítulos en español. Todo (imagen, voz y diálogo) lo genera Muse.
 - Publico desde Brasil y quiero monetizar con el Creator Rewards Program: los capítulos duran más de 1 minuto (de 7 a 9 clips de 10 s), son aptos para TikTok, no usan marcas ni personajes con licencia (nada de Hello Kitty, Kirby, Sanrio o Nintendo), no muestran sangre y llevan la etiqueta de contenido de IA.
