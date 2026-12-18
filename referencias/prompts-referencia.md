@@ -39,8 +39,16 @@ Sube la Hoja 0 (la cara) como referencia. Es una sola pose, más fácil de logra
 ```
 Si sigue saliendo solo la cara, agrega al final: `Not a selfie, not a close-up, not a portrait, the full body and shoes must be visible.`
 
+### Hojas 1B y 1C: otros ángulos, uno por imagen
+Si Muse solo genera un ángulo por imagen, haz cada vista por separado. Sube la cara (Hoja 0) y el cuerpo de frente (Hoja 1A) como referencia. Usa el mismo prompt de la Hoja 1A, pero cambia la frase `Standing straight facing the camera, arms relaxed at her sides` por:
+
+- **1B, tres cuartos** (`lulu-01b-tres-cuartos.png`): `Standing with her body turned 45 degrees to the left, three-quarter view, face looking slightly toward the camera, arms relaxed at her sides`
+- **1C, perfil** (`lulu-01c-perfil.png`): `Standing in strict side profile view facing left, we see the LEFT side of her face with the heart-shaped beauty mark visible under her left eye, arms relaxed at her sides`
+
+La vista de espalda no hace falta por ahora.
+
 ### Hoja 1: cuerpo completo en 4 vistas (`lulu-01-cuerpo.png`)
-Sube la Hoja 0 y la Hoja 1A como referencia.
+Opcional, si Muse logra varias vistas en una sola imagen. Sube la Hoja 0 y la Hoja 1A como referencia.
 ```
 3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Character reference sheet of LULU GLITCH, 20-year-old young woman, petite slim body, oversized head, huge sparkling dark brown eyes, extremely long thick eyelashes, small button nose, wide expressive mouth, small pink heart-shaped beauty mark under her LEFT eye, very long voluminous hot-pink neon hair with electric-blue streaks reaching her waist, giant white over-ear gaming headphones with glowing pink cat ears on top, oversized white hoodie with a red pixelated heart on the chest, sleeves covering half her hands, black leggings, chunky pink sneakers. Full body turnaround: front view, three-quarter view, side profile, back view, neutral standing pose, plain light gray background, consistent design in all views, no text.
 ```
