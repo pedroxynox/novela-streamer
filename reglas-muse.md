@@ -14,6 +14,11 @@
 - **Idioma:** diálogos en español (voz generada en Muse) con **subtítulos grandes en español** en todos los clips. El subtítulo repite exactamente lo que dice el personaje.
 - Formato vertical **9:16**.
 
+## Prompt negativo
+
+- Muse **no tiene campo aparte** para el negativo. Siempre va dentro del mismo prompt, al final, empezando con `Avoid:`.
+- Al darle un prompt a Pedro, entregarlo ya unido con su `Avoid:` en un solo bloque listo para copiar.
+
 ## Continuidad
 
 1. **Muse lee las imágenes directamente del repo** (rama `main`). Cada prompt empieza con la línea `Reference images from the GitHub repository pedroxynox/novela-streamer, branch main: ...` con la ruta de cada imagen del clip (carpeta `referencias/imagenes/`). Las imágenes nuevas tienen que estar fusionadas en `main` antes de usarlas.
