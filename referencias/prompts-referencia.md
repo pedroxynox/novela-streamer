@@ -182,10 +182,28 @@ Sube `pixel-01-cuerpo.webp` como referencia y cambia `EXPRESIÓN` al final:
 
 ## EL MANAGER
 
-### Hoja 1: cuerpo completo (`manager-01-cuerpo.png`)
+**Prompt negativo:**
 ```
-3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Character reference sheet of THE MANAGER, 50-year-old man, short round body, big bald head, thin curled mustache, tiny round tinted glasses over small beady black eyes, shiny purple suit with gold buttons, gold rings on every finger, phone in one hand and a stack of cash in the other. Full body turnaround: front view, three-quarter view, side profile, back view, neutral standing pose, plain light gray background, consistent design in all views, no text.
+photorealistic, realistic human proportions, live action, anime, 2D, flat illustration, blue eyes, green eyes, brand logos, real currency symbols
 ```
+
+### Hoja 1: cuerpo completo (`manager-01-cuerpo.webp`)
+```
+3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Character reference sheet of THE MANAGER, adult cartoon man, family-friendly, short round body, big bald head, thin curled mustache, tiny round tinted glasses over small beady black eyes, shiny purple suit with gold buttons, gold rings on every finger, phone always in one hand and a stack of cash in the other. The cash is cartoon play money with no real currency symbols. Full body turnaround: front view, three-quarter view, side profile, back view, neutral standing pose with a greedy smile, plain light gray background, consistent design in all views, no text.
+```
+
+### Expresiones, una por imagen
+Primero hay que fusionar `manager-01-cuerpo.webp` en `main`. Cambia `EXPRESIÓN` al final:
+```
+Reference images from the GitHub repository pedroxynox/novela-streamer, branch main: referencias/imagenes/manager-01-cuerpo.webp (The Manager character sheet). Use this image as the visual reference and keep exactly the same character design, face and marks. 3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail. Close-up portrait of THE MANAGER, adult cartoon man, family-friendly, short round body, big bald head, thin curled mustache, tiny round tinted glasses over small beady black eyes, shiny purple suit with gold buttons, gold rings on every finger, phone always in one hand and a stack of cash in the other. The cash is cartoon play money with no real currency symbols. Plain light gray background, vertical 9:16 framing, no text. Expression: EXPRESIÓN
+```
+
+| Expresión | Texto para el prompt | Archivo |
+|---|---|---|
+| Codicia | `greedy excited face, cartoon dollar-sign sparkles reflected in his tinted glasses, huge grin` | `manager-exp-codicia.webp` |
+| Billetes | `happily counting the stack of play money, licking his thumb, satisfied smile` | `manager-exp-billetes.webp` |
+| Llamada secreta | `whispering into his phone while covering his mouth with his hand, eyes looking sideways, suspicious` | `manager-exp-llamada.webp` |
+| Falso amable | `fake sweet smile, both arms open as if to give a hug, eyebrows raised` | `manager-exp-falso-amable.webp` |
 
 ---
 
