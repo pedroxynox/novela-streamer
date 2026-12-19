@@ -200,7 +200,7 @@ Reference images from the GitHub repository pedroxynox/novela-streamer, branch m
 
 | Expresión | Texto para el prompt | Archivo |
 |---|---|---|
-| Codicia | `greedy excited face, cartoon dollar-sign sparkles reflected in his tinted glasses, huge grin` | `manager-exp-codicia.webp` |
+| Codicia | `greedy excited face, golden coin sparkles reflected in his tinted glasses, huge grin` | `manager-exp-codicia.webp` |
 | Billetes | `happily counting the stack of play money, licking his thumb, satisfied smile` | `manager-exp-billetes.webp` |
 | Llamada secreta | `whispering into his phone while covering his mouth with his hand, eyes looking sideways, suspicious` | `manager-exp-llamada.webp` |
 | Falso amable | `fake sweet smile, both arms open as if to give a hug, eyebrows raised` | `manager-exp-falso-amable.webp` |
@@ -257,3 +257,18 @@ Segunda imagen: cambia `Wide shot` por `Medium shot of the wooden table with the
 3D animated environment, Pixar-style, vibrant saturated colors, cinematic lighting, high detail, 8k render, no characters. Huge exaggerated luxury living room, everything gold, giant crystal chandelier, golden streaming setup with three monitors, ring lights, glass cabinets full of golden trophies, white marble floor, large portrait of a blonde woman on the wall. Wide shot, vertical 9:16 framing.
 ```
 Segunda imagen: cambia `Wide shot` por `Medium shot of the golden streaming setup with three monitors`.
+
+### Oficina del Manager (`esc-oficina-01.webp`)
+```
+3D animated environment, Pixar-style, vibrant saturated colors, cinematic lighting, high detail, 8k render, no characters. Small flashy manager office at night, purple velvet walls, shiny gold desk, big purple velvet chair, a wall of many screens showing a colorful live stream and a huge viewer counter, stacks of cartoon play money on the desk, golden piggy bank, neon sign shaped like a golden coin, window with city lights behind. Wide shot, vertical 9:16 framing. Avoid: people, characters, photorealistic, live action, anime, 2D, brand logos, real platform logos, real currency symbols, licensed characters.
+```
+
+### Ciudad de noche (`esc-ciudad-01.webp`)
+```
+3D animated environment, Pixar-style, vibrant saturated colors, cinematic lighting, high detail, 8k render, no characters. Big colorful cartoon city at night seen from above, tall buildings with warm lit windows, glowing streets, one apartment window in the center glowing pink and purple neon, starry sky with a crescent moon. Wide aerial shot, vertical 9:16 framing. Avoid: people, characters, photorealistic, live action, anime, 2D, brand logos, real landmarks, text.
+```
+
+### Llamada de la abuela (`prop-llamada-abuela.webp`)
+```
+3D animated render, Pixar-style, vibrant saturated colors, soft cinematic lighting, high detail, no characters. Close-up of a smartphone screen with a generic unbranded incoming call interface, no logos, caller name "Abuela" with a grandmother emoji, green answer button and red decline button, soft pink glow. Vertical 9:16 framing. Avoid: people, characters, photorealistic, brand logos, real phone brand, misspelled text.
+```

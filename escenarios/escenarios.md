@@ -19,3 +19,18 @@
 ## 4. Mansión dorada de Krystal
 
 - **ADN:** `huge exaggerated luxury living room, everything gold, giant crystal chandelier, golden streaming setup with three monitors, ring lights, glass cabinets full of golden streamer trophies, white marble floor, portrait of Krystal on the wall`
+
+## 5. Oficina del Manager
+
+- **ADN:** `small flashy manager office at night, purple velvet walls, shiny gold desk, big purple velvet chair, a wall of many screens showing a colorful live stream and a huge viewer counter, stacks of cartoon play money on the desk, golden piggy bank, neon sign shaped like a golden coin, window with city lights behind`
+- **Uso:** escenas del Manager solo (llamadas, mirando el live). Desde el Capítulo 3.
+
+## 6. Ciudad de noche (vista desde arriba)
+
+- **ADN:** `big colorful cartoon city at night seen from above, tall buildings with warm lit windows, glowing streets, one apartment window in the center glowing pink and purple neon, starry sky with a crescent moon`
+- **Uso:** planos de apertura y pausas entre escenas en todos los capítulos. La ventana rosa es la de Lulú.
+
+## 7. Prop: llamada de la abuela
+
+- **ADN:** `close-up of a smartphone screen with a generic unbranded incoming call interface, no logos, caller name "Abuela" with a grandmother emoji, green answer button and red decline button, soft pink glow`
+
