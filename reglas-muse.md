@@ -28,6 +28,7 @@
 5. Un solo escenario y **máximo 2 personajes por clip, contando los que solo se oyen** (fuera de cámara, teléfono, videollamada). Máximo 4 imágenes de referencia. Con más, Muse distorsiona las caras (pasó en el Capítulo 3).
    - Cada prompt dice `Only X and Y appear in this clip, no other characters.`
    - **Quien habla tiene que estar en pantalla.** Si en la toma sale un personaje y se oye la voz de otro, Muse pone el diálogo en la boca del que se ve (pasó en el clip 14 del Capítulo 3). Las voces fuera de cámara solo funcionan si en la toma no hay nadie más con la boca visible.
+   - Para llamadas por teléfono: mostrar a quien contesta **de espaldas** y la pantalla del celular con ondas de sonido. Así nadie mueve la boca y Muse no confunde las voces (clip 19 del Capítulo 3).
 6. Luz: neón rosa/morado dentro del live; azul frío y oscuro fuera del live.
 
 ## Transiciones (edición local)
