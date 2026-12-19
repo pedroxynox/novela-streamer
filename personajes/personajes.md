@@ -93,5 +93,24 @@
 
 ## El Manager
 
-- **Rol:** representante de Lulú. ¿Aliado o traidor? Vende los lives a alguien desconocido.
-- **ADN:** `THE MANAGER, 50-year-old man, short round body, big bald head, thin curled mustache, tiny round tinted glasses over small beady black eyes, shiny purple suit with gold buttons, gold rings on every finger, phone always in one hand and a stack of cash in the other`
+- **Rol:** representante de Lulú. ¿Aliado o traidor? Vende los lives a alguien desconocido (se revela en el cap. 8).
+- **Personalidad:** solo piensa en el dinero y en los números del live. Habla rápido, como vendedor de televisión. Le dice "mi estrellita" a Lulú.
+- **Entra en:** el Capítulo 3. Desde ahí deja pistas pequeñas (llamadas misteriosas que corta rápido), sin revelar nada.
+- **Fotos de referencia** (pendientes, en `referencias/imagenes/`): siempre subir `manager-01-cuerpo.webp` + la expresión del clip.
+
+  | Emoción del clip | Imagen |
+  |---|---|
+  | Codicioso, ve dinero | `manager-exp-codicia.webp` |
+  | Contando billetes | `manager-exp-billetes.webp` |
+  | Llamada secreta | `manager-exp-llamada.webp` |
+  | Falso amable | `manager-exp-falso-amable.webp` |
+
+- **ADN:** `THE MANAGER, adult cartoon man, family-friendly, short round body, big bald head, thin curled mustache, tiny round tinted glasses over small beady black eyes, shiny purple suit with gold buttons, gold rings on every finger, phone always in one hand and a stack of cash in the other`
+
+## Fans del chat (personajes de texto)
+
+- **Rol:** usuarios que comentan en todos los capítulos. Dan diálogo y humor: Lulú les contesta en voz alta. No tienen cuerpo ni imagen; solo aparecen como mensajes en el chat, siempre en español.
+- **@mimi_07:** la fan número uno de Lulú. La defiende de todo, mucha emoción y corazones. Nombre de usuario en **rosa**. Ya aparece en `sinnombre-01-chat.webp`.
+- **@axelito:** el chistoso del chat. Hace bromas de todo y "saluda desde México". Nombre de usuario en **naranja**. También aparece en `sinnombre-01-chat.webp`.
+- **@krys_fan_01:** troll de #TeamKrystal. Ataca a Lulú y defiende a Krystal. Nombre de usuario en **dorado** con una coronita 👑.
+- **ADN en los prompts:** `chat message from user "@NOMBRE" with the username in COLOR, written in Spanish, says "MENSAJE"` (cambiar NOMBRE, COLOR y MENSAJE).
