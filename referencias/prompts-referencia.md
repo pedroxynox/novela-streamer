@@ -117,15 +117,32 @@ Sube `bruno-01-cuerpo.webp` como referencia y cambia `EXPRESIÓN` al final:
 
 ## KRYSTAL DIAMOND
 
-### Hoja 1: cuerpo completo (`krystal-01-cuerpo.png`)
+**Importante:** su labial es **rojo brillante**, el mismo rojo de la marca de beso en el cuello de Bruno. Es la pista del Capítulo 3. Las uñas, la chaqueta y el pelo son dorados, pero los labios no.
+
+**Prompt negativo:**
 ```
-3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Character reference sheet of KRYSTAL DIAMOND, 22-year-old young woman, tall slim body, oversized head, sharp narrow jet-black eyes, arched eyebrows, huge glossy lips with evil smirk, enormous voluminous platinum-gold hair styled high, extremely long golden nails, gold sequin jacket, gold hoop earrings, diamond choker, white boots. Full body turnaround: front view, three-quarter view, side profile, back view, neutral standing pose, plain light gray background, consistent design in all views, no text.
+photorealistic, realistic human proportions, live action, anime, 2D, flat illustration, blue eyes, green eyes, gold lips, pink lips, nude lips, brand logos
 ```
 
-### Hoja 2: expresiones (`krystal-02-expresiones.png`)
+### Hoja 1: cuerpo completo (`krystal-01-cuerpo.webp`)
 ```
-3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Expression sheet of KRYSTAL DIAMOND, same character as the reference image, platinum-gold hair, long golden nails. Six close-up head shots in a grid: evil laugh with head back, fake crying, jealous glare, flipping her hair arrogantly, shocked losing her voice with hands on throat, sinister whisper to camera. Plain light gray background, no text.
+3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail, 8k render. Character reference sheet of KRYSTAL DIAMOND, adult young woman, family-friendly, tall slim body, oversized head, sharp narrow jet-black eyes, arched eyebrows, huge glossy lips with bright red lipstick and an evil smirk, enormous voluminous platinum-gold hair styled high, extremely long golden nails, gold sequin jacket, gold hoop earrings, diamond choker, white boots. Her lips are always bright red, never gold. Full body turnaround: front view, three-quarter view, side profile, back view, neutral standing pose with an arrogant smirk, plain light gray background, consistent design in all views, no text.
 ```
+
+### Expresiones, una por imagen
+Muse toma la hoja del repo, así que primero hay que fusionar `krystal-01-cuerpo.webp` en `main`. Cambia `EXPRESIÓN` al final:
+```
+Reference images from the GitHub repository pedroxynox/novela-streamer, branch main: referencias/imagenes/krystal-01-cuerpo.webp (Krystal Diamond character sheet). Use this image as the visual reference and keep exactly the same character design, face and marks. 3D animated character, Pixar-style, highly exaggerated cartoon proportions, vibrant saturated colors, soft cinematic lighting, high detail. Close-up portrait of KRYSTAL DIAMOND, adult young woman, family-friendly, tall slim body, oversized head, sharp narrow jet-black eyes, arched eyebrows, huge glossy lips with bright red lipstick and an evil smirk, enormous voluminous platinum-gold hair styled high, extremely long golden nails, gold sequin jacket, gold hoop earrings, diamond choker, white boots. Her lips are always bright red, never gold. Plain light gray background, vertical 9:16 framing, no text. Expression: EXPRESIÓN
+```
+
+| Expresión | Texto para el prompt | Archivo |
+|---|---|---|
+| Risa malvada | `evil laugh with her head thrown back, eyes closed, red lips wide open` | `krystal-exp-risa.webp` |
+| Llanto falso | `fake crying, dabbing one dry eye with a golden fingernail, peeking at the camera with the other eye` | `krystal-exp-llanto-falso.webp` |
+| Celos | `jealous glare, narrowed eyes, red lips pressed tight` | `krystal-exp-celos.webp` |
+| Arrogante | `flipping her huge platinum-gold hair arrogantly, chin up, smug smile` | `krystal-exp-arrogante.webp` |
+| Sin voz | `shocked, both hands on her throat, red lips wide open but no sound, eyes huge and panicked` | `krystal-exp-sin-voz.webp` |
+| Susurro siniestro | `leaning toward the camera, sinister whisper, one golden fingernail on her red lips` | `krystal-exp-susurro.webp` |
 
 ---
 

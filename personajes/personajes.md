@@ -60,7 +60,19 @@
 ## Krystal Diamond (streamer rival)
 
 - **Rol:** rival celosa y venenosa. Tiene más dinero pero menos seguidores que Lulú.
-- **ADN:** `KRYSTAL DIAMOND, 22-year-old young woman, tall slim body, oversized head, sharp narrow jet-black eyes, arched eyebrows, huge glossy lips with evil smirk, enormous voluminous platinum-gold hair styled high, extremely long golden nails, gold sequin jacket, gold hoop earrings, diamond choker, white boots`
+- **Secreto (cap. 3):** ella es la que besó a Bruno. Su labial es del mismo rojo que la marca en el cuello de Bruno, y Lulú lo nota en el live.
+- **Fotos de referencia** (pendientes, en `referencias/imagenes/`): siempre subir `krystal-01-cuerpo.webp` + la expresión del clip.
+
+  | Emoción del clip | Imagen |
+  |---|---|
+  | Risa malvada | `krystal-exp-risa.webp` |
+  | Llanto falso | `krystal-exp-llanto-falso.webp` |
+  | Celos | `krystal-exp-celos.webp` |
+  | Arrogante | `krystal-exp-arrogante.webp` |
+  | Sin voz (cap. 3) | `krystal-exp-sin-voz.webp` |
+  | Susurro siniestro | `krystal-exp-susurro.webp` |
+
+- **ADN:** `KRYSTAL DIAMOND, adult young woman, family-friendly, tall slim body, oversized head, sharp narrow jet-black eyes, arched eyebrows, huge glossy lips with bright red lipstick and an evil smirk, enormous voluminous platinum-gold hair styled high, extremely long golden nails, gold sequin jacket, gold hoop earrings, diamond choker, white boots`
 
 ## Mr. Pixel (el gato de Lulú)
 
