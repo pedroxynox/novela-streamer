@@ -78,7 +78,7 @@
   | Sin voz (cap. 3) | `krystal-exp-sin-voz.webp` |
   | Susurro siniestro | `krystal-exp-susurro.webp` |
 
-- **ADN:** `KRYSTAL DIAMOND, adult young woman, family-friendly, tall slim body, oversized head, sharp narrow jet-black eyes, arched eyebrows, huge glossy lips with bright red lipstick and an evil smirk, enormous voluminous platinum-gold hair styled high, extremely long golden nails, gold sequin jacket, gold hoop earrings, diamond choker, white boots`
+- **ADN:** `KRYSTAL DIAMOND, adult young woman, family-friendly, tall slim body, oversized head, sharp narrow jet-black eyes, arched eyebrows, huge glossy lips with bright red lipstick and an evil smirk, enormous voluminous platinum-gold hair styled high, extremely long golden nails, gold sequin jacket over a white crop top, white pants, gold hoop earrings, diamond choker, white high-heeled boots`
 - **VOZ:** `VOICE KRYSTAL DIAMOND: adult young woman, low husky elegant voice with a smoky tone, Latin American Spanish with an exaggerated posh accent, speaks slowly and drawls the last syllable of each sentence, sarcastic and mocking, calls people "querida", ends many lines with a short breathy evil laugh, her fake crying is theatrical and over the top, never high-pitched or sweet`
 
 ## Mr. Pixel (el gato de Lulú)
