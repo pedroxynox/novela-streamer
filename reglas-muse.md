@@ -18,9 +18,10 @@
 
 1. **Muse lee las imágenes directamente del repo** (rama `main`). Cada prompt empieza con la línea `Reference images from the GitHub repository pedroxynox/novela-streamer, branch main: ...` con la ruta de cada imagen del clip (carpeta `referencias/imagenes/`). Las imágenes nuevas tienen que estar fusionadas en `main` antes de usarlas.
 2. Copiar el **bloque ADN** del personaje (`personajes/`) y del escenario (`escenarios/`) idéntico en cada prompt.
-3. El final de cada clip describe cómo empieza el siguiente: misma pose, mismo lugar, misma luz.
-4. Un solo escenario y 1–2 personajes por clip.
-5. Luz: neón rosa/morado dentro del live; azul frío y oscuro fuera del live.
+3. Copiar el **bloque VOZ** (`personajes/`) de cada personaje que habla o se oye en el clip, idéntico, justo después de su ADN. Desde el Capítulo 3. Si Muse permite usar el audio de un clip anterior como referencia de voz, agregarlo también.
+4. El final de cada clip describe cómo empieza el siguiente: misma pose, mismo lugar, misma luz.
+5. Un solo escenario y 1–2 personajes por clip.
+6. Luz: neón rosa/morado dentro del live; azul frío y oscuro fuera del live.
 
 ## Transiciones (edición local)
 
@@ -53,7 +54,7 @@ Se aplican al unir los clips, en edición local, sin gastar cupo de vídeo. Sirv
 ```
 CLIP X — [escenario] — [segundos]
 Imágenes del repo: [rutas]
-Prompt Muse: [línea de imágenes del repo] + [estilo] + [ADN personaje] + [ADN escenario] + [acción] + [cámara] + [luz]
+Prompt Muse: [línea de imágenes del repo] + [estilo] + [ADN personaje] + [VOZ personaje] + [ADN escenario] + [acción] + [cámara] + [luz]
 Diálogo (voz en Muse): Personaje: "..." / Personaje: "..." / Personaje: "..." (3 o 4 frases)
 Subtítulo: "..."
 Termina con: [pose/encuadre final que enlaza con el siguiente clip]
