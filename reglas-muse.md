@@ -6,7 +6,11 @@
 - Un capítulo = **7 a 9 clips** (70–90 s). Nunca menos de 60 s, porque TikTok solo paga videos de más de 1 minuto. El Capítulo 1 terminó con 12 clips (120 s) al sumar 3 rellenos.
 - **Clip 1 = gancho:** arranca en el momento más fuerte. Nada de "hola chicos".
 - **Último clip = cliffhanger:** revelación a medias, mensaje de @SinNombre o Mr. Pixel mirando a cámara.
-- **Diálogo:** 1–2 frases por clip, máximo ~20–25 palabras. Muy dramático y exagerado, en tono de telenovela seria.
+- **Diálogo (regla de toda la serie):** cada clip lleva **3 o 4 frases cortas** (unas 25–35 palabras en total), con intercambio rápido entre personajes y sin silencios. Nunca un clip con 1 sola frase, salvo que sea un momento de shock que se resuelve en el clip siguiente.
+  - Si hay un solo personaje, que reaccione en voz alta a lo que ve (el chat, la pantalla, el gato) o que le hable al chat.
+  - Mezclar drama y humor: el drama lo lleva Lulú; Bruno pone el chiste o la excusa absurda.
+  - Frases cortas (5–12 palabras cada una), para que quepan en 10 s sin que la voz salga apurada.
+  - Muy dramático y exagerado, en tono de telenovela seria.
 - **Idioma:** diálogos en español (voz generada en Muse) con **subtítulos grandes en español** en todos los clips. El subtítulo repite exactamente lo que dice el personaje.
 - Formato vertical **9:16**.
 
@@ -38,13 +42,19 @@ Se aplican al unir los clips, en edición local, sin gastar cupo de vídeo. Sirv
 - No subir el vídeo unido a GitHub. Lo que mantiene la secuencia para otra sesión o para otra persona es el texto: estado, orden y prompts completos. Un storyboard ligero de fotogramas sí se puede subir.
 - Los prompts completos y listos para pegar, con las rutas de imágenes del repo y el bloque ADN, permitieron que otra cuenta generara los rellenos siguiendo la secuencia.
 
+## Filtro de seguridad de Muse
+
+- El CLIP 18 del Capítulo 2 se bloqueó con: mano de Bruno en el hombro de Lulú que ella rechaza, "nos vamos a dormir" y "la oscuridad también es romántica". Se arregló quitando el contacto físico y esas frases, y agregando `Comedic family-friendly scene, no physical contact`.
+- Entre Lulú y Bruno: nada de contacto físico ni frases de pareja de noche. El romance va por celos, excusas y comedia.
+- Si un clip con Lulú se vuelve a bloquear, el siguiente sospechoso es la edad exacta en su ADN ("20-year-old"). Cambiarla solo con aprobación de Pedro.
+
 ## Plantilla de clip
 
 ```
 CLIP X — [escenario] — [segundos]
 Imágenes del repo: [rutas]
 Prompt Muse: [línea de imágenes del repo] + [estilo] + [ADN personaje] + [ADN escenario] + [acción] + [cámara] + [luz]
-Diálogo (voz en Muse): "..."
+Diálogo (voz en Muse): Personaje: "..." / Personaje: "..." / Personaje: "..." (3 o 4 frases)
 Subtítulo: "..."
 Termina con: [pose/encuadre final que enlaza con el siguiente clip]
 ```

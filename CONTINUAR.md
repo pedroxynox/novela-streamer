@@ -8,7 +8,7 @@ Hola. Estamos creando juntos una serie de micronovelas para TikTok llamada "NO A
 CONTEXTO
 - Genero las imágenes y los videos con Muse: clips de 10 segundos como máximo, hasta 6 clips por mensaje, con un cupo semanal de vídeos (unir y editar clips no gasta cupo). Muse tiene acceso a este repo y toma las imágenes de referencia de referencias/imagenes/ (rama main), así que cada prompt empieza con la lista de rutas de las imágenes que usa.
 - Estilo: animación 3D tipo Pixar MUY exagerada (cabeza grande, ojos enormes, proporciones de caricatura). Ya probamos un estilo más humano y no me gustó. Todos los humanos tienen ojos cafés oscuros o negros.
-- Diálogos en español con subtítulos en español. Todo (imagen, voz y diálogo) lo genera Muse.
+- Diálogos en español con subtítulos en español, con bastante diálogo: 3 o 4 frases cortas por clip. Todo (imagen, voz y diálogo) lo genera Muse.
 - Publico desde Brasil y quiero monetizar con el Creator Rewards Program: los capítulos duran más de 1 minuto (de 7 a 9 clips de 10 s), son aptos para TikTok, no usan marcas ni personajes con licencia (nada de Hello Kitty, Kirby, Sanrio o Nintendo), no muestran sangre y llevan la etiqueta de contenido de IA.
 - Drama serio de telenovela con suspenso y fantasía clara: el chat cambia la realidad. Diálogos muy dramáticos y exagerados. Gancho en los primeros 3 segundos y cliffhanger al final de cada capítulo. Continuidad total entre clips.
 
@@ -27,8 +27,9 @@ ESTADO ACTUAL
 - Capítulo 1: los 9 clips están generados y se sumaron 3 rellenos (capitulos/capitulo-01-relleno.md). Versión final: 12 clips, 120 s, 720x1280, en este orden: CLIP 1, CLIP 2, RELLENO A, CLIP 3, CLIP 4, RELLENO B, CLIP 5, CLIP 6, RELLENO C, CLIP 7, CLIP 8, CLIP 9. Existen versiones de 90 s, 120 s sin transiciones y 120,7 s con transiciones (reglas-muse.md, sección Transiciones). Los vídeos no están en el repo; el estado está en capitulos/capitulo-01.md.
 - Pendiente: Pedro revisa la versión de 120,7 s con transiciones (intensidad del glitch, cortes A/B/C, diálogos iguales a los subtítulos) y después se publica según capitulos/capitulo-01.md.
 - Pendiente: repetir sinnombre-02-vacio porque salió con el chat en inglés.
-- Capítulo 2: guion listo en capitulos/capitulo-02.md (20 clips, 200 s, 6 de relleno, ritmo más rápido). Clips 1 al 15 ya generados; los clips 16 al 20 se reescribieron con más diálogo. Siguiente paso: generar del 16 al 20 con "Genera el CLIP N del archivo capitulos/capitulo-02.md".
+- Capítulo 2: terminado. Los 20 clips están generados (capitulos/capitulo-02.md, 200 s). Falta unirlos con las transiciones y publicarlo.
+- Regla nueva para todos los capítulos: 3 o 4 frases de diálogo por clip, con intercambio rápido y sin silencios (reglas-muse.md).
 - Más adelante: Doña Chela, Krystal Diamond, el Manager, Estrella Peña (la madre, que es @SinNombre) y los demás escenarios, cuando aparezcan en la historia.
 
-Empieza confirmando que leíste el repo y resumiendo en pocas líneas dónde estamos. Luego seguimos con los clips del Capítulo 2 o con lo pendiente, según lo que pida Pedro.
+Empieza confirmando que leíste el repo y resumiendo en pocas líneas dónde estamos. Luego seguimos con el Capítulo 3 o con lo pendiente, según lo que pida Pedro.
 ```
