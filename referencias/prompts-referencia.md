@@ -16,7 +16,7 @@ Estas imágenes son la "base" de la serie. Se generan en **Muse** y luego se sub
 
 **Regla del estilo:** todo bien exagerado estilo Pixar: cabezas grandes, ojos enormes, proporciones de caricatura. Todos los humanos tienen ojos cafés oscuros o negros.
 
-**Prompt negativo** (opcional: evita que salga demasiado humano o en otro estilo. Si Muse tiene un campo de "negative prompt" o "evitar", pegarlo ahí; si no, agregar al final del prompt `Avoid: ...`):
+**Prompt negativo:** Muse no tiene un campo aparte para el negativo. Siempre se pega al final del mismo prompt, empezando con `Avoid:`. Ejemplo:
 ```
 photorealistic, realistic human proportions, live action, anime, 2D, flat illustration, blue eyes, green eyes, violet eyes
 ```
