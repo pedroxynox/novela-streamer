@@ -28,7 +28,7 @@ ESTADO ACTUAL
 - Pendiente: Pedro revisa la versión de 120,7 s con transiciones (intensidad del glitch, cortes A/B/C, diálogos iguales a los subtítulos) y después se publica según capitulos/capitulo-01.md.
 - Pendiente: repetir sinnombre-02-vacio porque salió con el chat en inglés.
 - Capítulo 2: terminado. Los 20 clips están generados (capitulos/capitulo-02.md, 200 s). Falta unirlos con las transiciones y publicarlo.
-- Capítulo 3: guion listo en capitulos/capitulo-03.md (20 clips de historia, 200 s). Imágenes listas en main. Siguiente paso: generarlo en Muse con "Genera el CLIP N del archivo capitulos/capitulo-03.md".
+- Capítulo 3: se genera como un solo vídeo de 90 s en Muse con capitulos/capitulo-03-90s.md (9 escenas de 10 s, un solo prompt). Siguiente paso: "Genera el vídeo de 90 segundos del archivo capitulos/capitulo-03-90s.md". La versión de 20 clips (capitulos/capitulo-03.md) queda como respaldo.
 - Regla nueva para todos los capítulos: 3 o 4 frases de diálogo por clip, con intercambio rápido y sin silencios (reglas-muse.md).
 - Más adelante: Doña Chela, Krystal Diamond, el Manager, Estrella Peña (la madre, que es @SinNombre) y los demás escenarios, cuando aparezcan en la historia.
 

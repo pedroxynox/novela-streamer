@@ -1,5 +1,7 @@
 # Capítulo 3: La rival
 
+> **Versión que se usa ahora:** `capitulo-03-90s.md`, un solo vídeo de 90 s generado de una vez en Muse. Este archivo de 20 clips queda como respaldo.
+
 **Duración:** 20 clips de 10 s = 200 s (3 min 20 s). Los 20 son de historia, sin relleno. **Lugares:** cuarto de stream, mansión de Krystal, oficina del Manager, ciudad de noche y pasillo. Sigue la misma noche, justo después de la notificación dorada del Capítulo 2.
 
 **Resumen:** Krystal Diamond entra al live por videollamada y acusa a Lulú de robarle seguidores. El chat suelta pistas y Lulú descubre que el labial "Rojo Traición" de Krystal es el mismo rojo del cuello de Bruno: ella es la del beso. Cuando Krystal va a contarlo todo, @SinNombre escribe "KRYSTAL SE QUEDARÁ SIN VOZ", y pasa. El Manager festeja los 150,000 espectadores y hace una llamada secreta. @SinNombre avisa que "todo tiene un precio". El chat vota que Lulú no perdone a Bruno. La abuela llama: ya vio a SinNombre antes. Cierra con la abuela tocando la puerta: "no mires el chat".

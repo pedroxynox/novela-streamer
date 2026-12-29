@@ -46,7 +46,8 @@ Se aplican al unir los clips, en edición local, sin gastar cupo de vídeo. Sirv
 
 ## Aprendizajes de producción
 
-- Cada vídeo que genera Muse dura como máximo unos 10 s. No se puede pedir un clip de 20 o 30 s: un vídeo más largo son varios clips unidos. Máximo 6 clips por mensaje.
+- En los capítulos 1 y 2, cada vídeo de Muse duraba como máximo unos 10 s y un vídeo más largo eran varios clips unidos (máximo 6 clips por mensaje).
+- Desde el Capítulo 3, Muse puede generar el capítulo entero en un solo vídeo de 90 s. El prompt va dividido en escenas de 10 s con su tiempo, y cada escena sigue las reglas de continuidad (máximo 2 personajes y quien habla en pantalla). Ver `capitulos/capitulo-03-90s.md`.
 - Generar vídeos gasta un **cupo semanal** distinto de los tokens. Unir o editar clips que ya existen es edición local y no gasta cupo.
 - No subir el vídeo unido a GitHub. Lo que mantiene la secuencia para otra sesión o para otra persona es el texto: estado, orden y prompts completos. Un storyboard ligero de fotogramas sí se puede subir.
 - Los prompts completos y listos para pegar, con las rutas de imágenes del repo y el bloque ADN, permitieron que otra cuenta generara los rellenos siguiendo la secuencia.
